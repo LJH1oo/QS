@@ -1,0 +1,147 @@
+T572C 000:165.740   SEGGER J-Link V8.16 Log File
+T572C 000:166.498   DLL Compiled: Feb 26 2025 12:07:26
+T572C 000:166.524   Logging started @ 2025-03-08 03:57
+T572C 000:166.549   Process: D:\Keil\Keil C51\UV4\UV4.exe
+T572C 000:166.969 - 166.574ms 
+T572C 000:167.169 JLINK_SetWarnOutHandler(...)
+T572C 000:167.197 - 0.197ms 
+T572C 000:167.226 JLINK_OpenEx(...)
+T572C 000:172.434   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T572C 000:173.734   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T572C 000:174.208   Decompressing FW timestamp took 237 us
+T572C 000:182.089   Hardware: V9.40
+T572C 000:182.203   S/N: 69400527
+T572C 000:182.240   OEM: SEGGER
+T572C 000:182.276   Feature(s): RDI, GDB, FlashDL, FlashBP, JFlash
+T572C 000:183.006   Bootloader: (FW returned invalid version)
+T572C 000:183.678   TELNET listener socket opened on port 19021
+T572C 000:183.744   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T572C 000:183.850   WEBSRV Webserver running on local port 19080
+T572C 000:183.944   Looking for J-Link GUI Server exe at: D:\Keil\Keil C51\ARM\Segger\JLinkGUIServer.exe
+T572C 000:184.013   Looking for J-Link GUI Server exe at: D:\Keil\J-Link\系统\JLink_V816\JLinkGUIServer.exe
+T572C 000:184.050   Forking J-Link GUI Server: D:\Keil\J-Link\系统\JLink_V816\JLinkGUIServer.exe
+T572C 000:491.799   Failed to connect to J-Link GUI Server.
+T572C 000:493.438 - 324.822ms returns "O.K."
+T572C 000:493.460 JLINK_GetEmuCaps()
+T572C 000:493.474 - 0.012ms returns 0xB9FF7BBF
+T572C 000:493.509 JLINK_TIF_GetAvailable(...)
+T572C 000:493.778 - 0.269ms 
+T572C 000:493.796 JLINK_SetErrorOutHandler(...)
+T572C 000:493.807 - 0.011ms 
+T572C 000:494.122 JLINK_ExecCommand("ProjectFile = "C:\Users\刘亚鑫\Desktop\程序\PROJECT\JLinkSettings.ini"", ...). 
+T572C 000:518.012   Ref file found at: D:\Keil\Keil C51\ARM\Segger\JLinkDevices.ref
+T572C 000:518.127   REF file references invalid XML file: D:\Keil\J-Link\系统\JLink_V816\JLinkDevices.xml
+T572C 000:519.467 - 25.347ms returns 0x00
+T572C 000:519.520 JLINK_ExecCommand("Device = STM32F407VETx", ...). 
+T572C 000:520.567   Device "STM32F407VE" selected.
+T572C 000:520.815 - 1.278ms returns 0x00
+T572C 000:520.831 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T572C 000:520.947   ERROR: Unknown command
+T572C 000:520.968 - 0.122ms returns 0x01
+T572C 000:520.981 JLINK_GetHardwareVersion()
+T572C 000:520.993 - 0.011ms returns 94000
+T572C 000:521.006 JLINK_GetDLLVersion()
+T572C 000:521.018 - 0.011ms returns 81600
+T572C 000:521.030 JLINK_GetOEMString(...)
+T572C 000:521.042 JLINK_GetFirmwareString(...)
+T572C 000:521.054 - 0.012ms 
+T572C 000:521.069 JLINK_GetDLLVersion()
+T572C 000:521.081 - 0.012ms returns 81600
+T572C 000:521.095 JLINK_GetCompileDateTime()
+T572C 000:521.106 - 0.011ms 
+T572C 000:521.121 JLINK_GetFirmwareString(...)
+T572C 000:521.132 - 0.011ms 
+T572C 000:521.144 JLINK_GetHardwareVersion()
+T572C 000:521.155 - 0.011ms returns 94000
+T572C 000:521.167 JLINK_GetSN()
+T572C 000:521.178 - 0.011ms returns 69400527
+T572C 000:521.197 JLINK_GetOEMString(...)
+T572C 000:521.294 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T572C 000:521.955 - 0.741ms returns 0x00
+T572C 000:521.968 JLINK_HasError()
+T572C 000:521.985 JLINK_SetSpeed(5000)
+T572C 000:522.109 - 0.124ms 
+T572C 000:522.312 JLINK_HasError()
+T572C 000:522.326 JLINK_SetResetType(JLINKARM_RESET_TYPE_NORMAL)
+T572C 000:522.400 - 0.073ms returns JLINKARM_RESET_TYPE_NORMAL
+T572C 000:522.412 JLINK_Reset()
+T572C 000:522.917   InitTarget() start
+T572C 000:522.943    J-Link Script File: Executing InitTarget()
+T572C 000:523.092   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 000:608.319   Error: Failed to initialized DAP.
+T572C 000:608.391   Can not attach to CPU. Trying connect under reset.
+T572C 000:658.890   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 000:744.448   Error: Failed to initialized DAP.
+T572C 000:744.479   Connecting to CPU via connect under reset failed.
+T572C 000:794.928   InitTarget() end - Took 271ms
+T572C 000:795.027   Connect failed. Resetting via Reset pin and trying again.
+T572C 000:856.744   InitTarget() start
+T572C 000:856.801    J-Link Script File: Executing InitTarget()
+T572C 000:857.084   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 000:941.947   Error: Failed to initialized DAP.
+T572C 000:942.002   Can not attach to CPU. Trying connect under reset.
+T572C 000:992.935   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:078.711   Error: Failed to initialized DAP.
+T572C 001:078.761   Connecting to CPU via connect under reset failed.
+T572C 001:129.316   InitTarget() end - Took 272ms
+T572C 001:129.357 - 606.944ms 
+T572C 001:129.376 JLINK_GetId()
+T572C 001:129.653   InitTarget() start
+T572C 001:129.681    J-Link Script File: Executing InitTarget()
+T572C 001:129.812   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:215.022   Error: Failed to initialized DAP.
+T572C 001:215.115   Can not attach to CPU. Trying connect under reset.
+T572C 001:265.621   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:351.436   Error: Failed to initialized DAP.
+T572C 001:351.471   Connecting to CPU via connect under reset failed.
+T572C 001:402.546   InitTarget() end - Took 272ms
+T572C 001:402.617   Connect failed. Resetting via Reset pin and trying again.
+T572C 001:464.612   InitTarget() start
+T572C 001:464.677    J-Link Script File: Executing InitTarget()
+T572C 001:464.960   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:550.320   Error: Failed to initialized DAP.
+T572C 001:550.357   Can not attach to CPU. Trying connect under reset.
+T572C 001:601.653   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:687.388   Error: Failed to initialized DAP.
+T572C 001:687.479   Connecting to CPU via connect under reset failed.
+T572C 001:738.458   InitTarget() end - Took 273ms
+T572C 001:738.497 - 609.120ms returns 0x00000000
+T572C 001:738.521 JLINK_GetId()
+T572C 001:738.767   InitTarget() start
+T572C 001:738.800    J-Link Script File: Executing InitTarget()
+T572C 001:738.981   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:824.467   Error: Failed to initialized DAP.
+T572C 001:824.550   Can not attach to CPU. Trying connect under reset.
+T572C 001:875.636   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 001:961.031   Error: Failed to initialized DAP.
+T572C 001:961.076   Connecting to CPU via connect under reset failed.
+T572C 002:011.768   InitTarget() end - Took 272ms
+T572C 002:011.886   Connect failed. Resetting via Reset pin and trying again.
+T572C 002:074.001   InitTarget() start
+T572C 002:074.071    J-Link Script File: Executing InitTarget()
+T572C 002:074.381   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 002:159.260   Error: Failed to initialized DAP.
+T572C 002:159.292   Can not attach to CPU. Trying connect under reset.
+T572C 002:209.841   SWD selected. Executing JTAG -> SWD switching sequence.
+T572C 002:295.338   Error: Failed to initialized DAP.
+T572C 002:295.400   Connecting to CPU via connect under reset failed.
+T572C 002:345.725   InitTarget() end - Took 271ms
+T572C 002:345.780 - 607.258ms returns 0x00000000
+T572C 002:352.846 JLINK_GetFirmwareString(...)
+T572C 002:352.868 - 0.022ms 
+T572C 007:188.590 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:188.886 - 0.296ms returns 0x00
+T572C 007:188.900 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:189.186 - 0.286ms returns 0x00
+T572C 007:189.200 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:189.440 - 0.240ms returns 0x00
+T572C 007:189.454 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:189.704 - 0.249ms returns 0x00
+T572C 007:189.717 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:189.898 - 0.180ms returns 0x00
+T572C 007:190.225 JLINK_SWO_Control(JLINKARM_SWO_CMD_GET_SPEED_INFO, ...)
+T572C 007:190.405 - 0.179ms returns 0x00
+T572C 011:560.182 JLINK_Close()
+T572C 011:568.741 - 8.560ms
+T572C 011:568.760   
+T572C 011:568.771   Closed

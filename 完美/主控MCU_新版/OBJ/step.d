@@ -1,0 +1,61 @@
+..\obj\step.o: ..\HARDWARE\Step.c
+..\obj\step.o: ..\HARDWARE\Step.h
+..\obj\step.o: ..\SYSTEM\sys\sys.h
+..\obj\step.o: ..\USER\stm32f4xx.h
+..\obj\step.o: ..\CORE\core_cm4.h
+..\obj\step.o: D:\Keil\Keil C51\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\step.o: ..\CORE\core_cmInstr.h
+..\obj\step.o: ..\CORE\core_cmFunc.h
+..\obj\step.o: ..\CORE\core_cm4_simd.h
+..\obj\step.o: ..\USER\system_stm32f4xx.h
+..\obj\step.o: ..\USER\stm32f4xx_conf.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_adc.h
+..\obj\step.o: ..\USER\stm32f4xx.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_crc.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_dbgmcu.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_dma.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_exti.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_flash.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_gpio.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_i2c.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_iwdg.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_pwr.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_rcc.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_rtc.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_sdio.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_spi.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_syscfg.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_tim.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_usart.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_wwdg.h
+..\obj\step.o: ..\FWLIB\inc\misc.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_cryp.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_hash.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_rng.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_can.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_dac.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_dcmi.h
+..\obj\step.o: ..\FWLIB\inc\stm32f4xx_fsmc.h
+..\obj\step.o: ..\SYSTEM\delay\delay.h
+..\obj\step.o: ..\SYSTEM\sys\sys.h
+..\obj\step.o: ..\HARDWARE\Timer.h
+..\obj\step.o: ..\HARDWARE\adc.h
+..\obj\step.o: ..\HARDWARE\dma.h
+..\obj\step.o: ..\HARDWARE\dht11.h
+..\obj\step.o: ..\HARDWARE\IO.h
+..\obj\step.o: ..\HARDWARE\motor.h
+..\obj\step.o: ..\HARDWARE\pump.h
+..\obj\step.o: ..\HARDWARE\servo.h
+..\obj\step.o: ..\HARDWARE\Step.h
+..\obj\step.o: ..\HARDWARE\usart.h
+..\obj\step.o: D:\Keil\Keil C51\ARM\ARMCC\Bin\..\include\stdio.h
+..\obj\step.o: D:\Keil\Keil C51\ARM\ARMCC\Bin\..\include\string.h
+..\obj\step.o: ..\HARDWARE\usart2.h
+..\obj\step.o: ..\HARDWARE\usart.h
+..\obj\step.o: ..\HARDWARE\usart3.h
+..\obj\step.o: D:\Keil\Keil C51\ARM\ARMCC\Bin\..\include\stdarg.h
+..\obj\step.o: D:\Keil\Keil C51\ARM\ARMCC\Bin\..\include\math.h
+..\obj\step.o: ..\HARDWARE\usart4.h
+..\obj\step.o: ..\HARDWARE\data.h
+..\obj\step.o: ..\HARDWARE\usart4.h
+..\obj\step.o: ..\HARDWARE\usart5.h

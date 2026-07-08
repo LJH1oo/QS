@@ -1,0 +1,30 @@
+#ifndef __USART2_H
+#define __USART2_H
+
+#include "stm32f4xx.h"
+#include <stdio.h>
+#include "sys.h"
+#include "usart.h"
+
+extern uint8_t Serial2_TxPacket[8];			   	//???��???????????
+extern uint8_t Serial2_RxHexPacket[21];				//???????Hex?????????  
+extern uint8_t Serial2_RxFlag;				      	//???????????????��
+extern volatile uint8_t Serial2_CmdRxFlag;
+extern uint8_t Serial2_CmdPacket[3];
+
+
+// ???????????
+#define EN_USART2_RX  1
+// ???????????��
+#define USART2_REC_LEN  2048
+
+
+
+
+void uart2_init(void);
+void Serial2_SendByte(uint8_t Byte);
+void Serial2_SendArray(uint8_t *Array, uint16_t Length);
+uint8_t Serial2_GetCmdRxFlag(void);
+
+
+#endif
